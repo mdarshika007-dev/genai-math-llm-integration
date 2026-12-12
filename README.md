@@ -3,15 +3,13 @@
 ### AIM:
 To design and implement a Python function for calculating the volume of a cylinder, integrate it with a chat completion system utilizing the function-calling feature of a large language model (LLM).
 
-### PROBLEM STATEMENT:
+##PROBLEM STATEMENT:
+To develop a chat completion system using a Large Language Model (LLM) that performs mathematical calculations through function calling and provides accurate results to user queries.
 
-### DESIGN STEPS:
-
-#### STEP 1:
-
-#### STEP 2:
-
-#### STEP 3:
+DESIGN STEPS:
+STEP 1:nstall and import the required Python libraries.
+STEP 2:Define the pentagon area calculation function and tool.
+STEP 3:Execute the function using OpenAI API and display the calculated area.
 
 ### PROGRAM:
 ~~~
