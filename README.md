@@ -70,3 +70,4 @@ print("212225220020")
 
 
 ### RESULT:
+Hence,the python program to design and implement a Python function for converting miles to km, integrating it with a chat completion system utilizing the function-calling feature of a large language model (LLM) is written successfully and executed.
